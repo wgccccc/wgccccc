@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-labelledby="title desc">
+  <title id="title">Recall at low false positive rates</title>
+  <desc id="desc">At one percent false positive rate A recalls twenty percent and B fifty percent. At five percent A reaches one hundred percent.</desc>
+  <rect width="820" height="330" rx="14" fill="#F6F8F7"/>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#193843">
+    <text x="24" y="29" font-weight="bold">Recall</text>
+    <text x="399" y="316" text-anchor="middle">False positive rate</text>
+    <g fill="none" stroke="#d1dcda">
+      <path d="M80 50H728 M80 150H728 M80 210H728 M80 250H728 M80 50V250"/>
+      <path d="M188 44V250 M620 44V250" stroke="#7a9297" stroke-dasharray="4 5"/>
+    </g>
+    <g text-anchor="end"><text x="67" y="55">100%</text><text x="67" y="155">50%</text><text x="67" y="215">20%</text><text x="67" y="255">0</text></g>
+    <g text-anchor="middle">
+      <text x="80" y="276">0</text><text x="188" y="276">1%</text><text x="296" y="276">2%</text>
+      <text x="404" y="276">3%</text><text x="512" y="276">4%</text><text x="620" y="276">5%</text><text x="728" y="276">6%</text>
+    </g>
+    <g fill="none" stroke-width="4" stroke-linejoin="round">
+      <path d="M80 250H188V210H620V50H728" stroke="#00796c"/>
+      <path d="M80 250H188V150H728" stroke="#bd5728" stroke-dasharray="10 6"/>
+    </g>
+    <g fill="#00796c"><circle cx="188" cy="210" r="6"/><circle cx="620" cy="50" r="6"/><text x="743" y="56" font-weight="bold">A</text></g>
+    <g fill="#bd5728"><circle cx="188" cy="150" r="6"/><circle cx="620" cy="150" r="6"/><text x="743" y="155" font-weight="bold">B</text></g>
+  </g>
+</svg>
